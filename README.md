@@ -5,7 +5,7 @@ BISWAPTOR (Binomial-based Structured Warrant Price Estimator) is an R/Shiny appl
 This public repository provides information about BISWAPTOR and the procedure for requesting access to its source code and supporting materials.
 
 ## Source Code Availability
-The BISWAPTOR source code and user manual are intended to be maintained in a private GitHub repository to protect the intellectual property rights of its creators.
+The BISWAPTOR source code and user manual are maintained in a private GitHub repository to protect the intellectual property rights of its creators.
 Access may be granted upon reasonable request, subject to authorization from the copyright holders.
 
 ## Access Request Procedure
